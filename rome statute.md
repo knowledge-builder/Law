@@ -28,13 +28,13 @@ The justice first establishes a conceptual framework for understanding treaties.
 The justice begins from traditional international law.
 
 **Core Principle**
-Traditional treaties primarily regulate relations between sovereign states.
+- Traditional treaties primarily regulate relations between sovereign states.
 
 **Meaning:**
-State ↔ State
+- State ↔ State
 
 rather than:
-State ↔ Own Citizens
+- State ↔ Own Citizens
 
 ### B. Three Categories of Treaties
 
