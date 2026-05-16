@@ -77,11 +77,11 @@ Host State ↔ Foreign National but grounded on: State ↔ State agreement
 The justice places the Rome Statute here.
 
 **Nature**
-These treaties regulate:
-How a state treats its OWN citizens.
+- These treaties regulate:
+- How a state treats its OWN citizens.
 
 **Important Shift**
-This moves international law beyond external interstate relations into internal sovereign conduct.
+- This moves international law beyond external interstate relations into internal sovereign conduct.
 
 ---
 
@@ -129,7 +129,9 @@ BEFORE the Philippines ratified the Rome Statute.
 
 ### B. Why This Matters
 The justice’s reasoning:
-The Philippines already possessed domestic criminal authority over these crimes. Therefore, the Rome Statute was not necessary to create the crimes domestically. This becomes foundational to his argument.
+- The Philippines already possessed domestic criminal authority over these crimes.
+- Therefore, the Rome Statute was not necessary to create the crimes domestically.
+- This becomes foundational to his argument.
 
 ---
 
@@ -199,8 +201,8 @@ A major focus of the hearing.
 Under the Rome Statute: The ICC acts only when a state is unwilling or unable genuinely to prosecute.
 
 ### B. Structural Model
-Domestic courts = primary
-ICC = secondary / backup
+- Domestic courts = primary
+- ICC = secondary / backup
 
 ### C. Justice’s Concern
 The justice argues: Complementarity itself is a procedural and jurisdictional mechanism, NOT merely substantive criminal law. Thus, Congress needed to explicitly authorize it.
